@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uproot"
+version = "0.1.0"
+description = "AI-powered privilege-escalation copilot"
+authors = [{name = "Aryan Giri"}]
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0",
+    "paramiko>=3.4.0",
+    "rich>=13.7.0",
+    "prompt_toolkit>=3.0.43",
+]
+
+[project.scripts]
+uproot = "uproot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["uproot*"]
