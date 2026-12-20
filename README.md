@@ -50,6 +50,34 @@ All commands and their output are recorded in the session logs, making it easier
 
 Windows enumeration and playbooks are present in the codebase, but they have not yet been validated against a live Windows target.
 
+## 🎥 Video Demonstration
+
+The following recordings demonstrate Uproot's workflow, from establishing an SSH connection to obtaining and verifying root access in the demonstration environment.
+
+### 1. SSH Connection & Enumeration
+
+The agent connects to the target machine over SSH and begins its enumeration process.
+
+[▶ Watch: SSH Connection & Enumeration](https://github.com/user-attachments/assets/0cba8d49-e438-44db-ab26-3eb8f299f7d5)
+
+### 2. Privilege Escalation Through Cron Jobs
+
+The agent identifies and uses a cron-job misconfiguration to obtain root privileges.
+
+[▶ Watch: Cron-Based Privilege Escalation](https://github.com/user-attachments/assets/a27664ab-106a-49af-b64f-c96821d96c9d)
+
+### 3. Reverse Shell & Root Verification
+
+Following instructions, the agent initiates a reverse-shell connection. The shell connection is intercepted, and the `whoami` command is executed to verify the session's privileges. The output confirms that the session is running as `root`.
+
+[▶ Watch: Reverse Shell & Root Verification](https://github.com/user-attachments/assets/e27bc77b-d015-4f82-98c4-bc952401b2a4)
+
+### Recording & Compression Notice
+
+**Transparency note:** These are edited demonstration recordings. I trimmed unnecessary portions and reduced video quality through compression to keep the clips lightweight and suitable for the GitHub README.
+
+Consequently, the uploaded recordings may not represent the original video quality or full execution timeline. The original recordings are not modified by these published compressed versions.
+
 ## Requirements
 
 - Python **3.9 or newer**.
